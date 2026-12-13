@@ -1,0 +1,20 @@
+
+[options]
+mode prove
+depth 1
+
+[engines]
+smtbmc boolector
+
+[script]
+read -formal -sv conventional_multiplier.sv PARAMETERIZED_MUTLIPLIER.sv multiplier_equiv_formal.sv
+prep -top multiplier_equiv_formal -flatten
+
+[files]
+rtl/multiplier/conventional_multiplier.sv
+rtl/multiplier/PARAMETERIZED_MUTLIPLIER.sv
+formal/multiplier_equiv_formal.sv
+
+
+
+

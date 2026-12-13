@@ -1,0 +1,21 @@
+﻿Device 1 N=8 cross-check transcript
+Icarus Verilog 14.0 (devel), s20260301-579-g15d870a52-dirty
+Scope: N=8 only; exhaustive unsigned operand-pair sweep.
+
+Compile command:
+"C:\Users\anshi\Downloads\oss-cad-suite-windows-x64-20261014\oss-cad-suite\bin\iverilog.exe" -B "C:\Users\anshi\Downloads\oss-cad-suite-windows-x64-20261014\oss-cad-suite\lib\ivl" -g2012 -s DEVICE1_N8_CROSSCHECK_TB -o "C:\Users\anshi\AppData\Local\Temp\device1_n8_crosscheck\DEVICE1_N8_CROSSCHECK_TB.vvp" "C:\Users\anshi\OneDrive\Desktop\ccode\autoaccel\rtl\multiplier\conventional_multiplier.sv" "C:\Users\anshi\OneDrive\Desktop\ccode\autoaccel\rtl\multiplier\PARAMETERIZED_MUTLIPLIER.sv" "C:\Users\anshi\OneDrive\Desktop\ccode\autoaccel\DEVICE1_N8_CROSSCHECK_TB.sv"
+Compile exit code: 0
+Compile output:
+(none)
+
+Simulation command:
+"C:\Users\anshi\AppData\Local\Temp\device1_n8_runtime\bin\vvp.exe" "C:\Users\anshi\AppData\Local\Temp\device1_n8_crosscheck\DEVICE1_N8_CROSSCHECK_TB.vvp"
+Simulator exit code: 0
+Simulation stdout:
+TOTAL TEST VECTORS: 65536
+CONVENTIONAL MISMATCHES: 0
+KARATSUBA MISMATCHES: 0
+DUT-TO-DUT MISMATCHES: 0
+FINAL STATUS: PASS
+C:\Users\anshi\OneDrive\Desktop\ccode\autoaccel\DEVICE1_N8_CROSSCHECK_TB.sv:104: $finish called at 65537000 (1ps)
+Simulation stderr:
